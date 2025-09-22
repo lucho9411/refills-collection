@@ -1,0 +1,1101 @@
+{
+	"info": {
+		"_postman_id": "11f43f2b-98e0-4fc6-a9fe-69b6b9254c61",
+		"name": "Prueba_Praxis",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Gateway",
+			"item": [
+				{
+					"name": "Refills",
+					"item": [
+						{
+							"name": "FindAll Refills Gateway",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://5.78.73.87:9001/api/v1/users/sales/list",
+									"protocol": "http",
+									"host": [
+										"5",
+										"78",
+										"73",
+										"87"
+									],
+									"port": "9001",
+									"path": [
+										"api",
+										"v1",
+										"users",
+										"sales",
+										"list"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "FindByUser Refills Gateway",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://5.78.73.87:9001/api/v1/users/sales/list/user?email=pruebas@gmail.com",
+									"protocol": "http",
+									"host": [
+										"5",
+										"78",
+										"73",
+										"87"
+									],
+									"port": "9001",
+									"path": [
+										"api",
+										"v1",
+										"users",
+										"sales",
+										"list",
+										"user"
+									],
+									"query": [
+										{
+											"key": "email",
+											"value": "pruebas@gmail.com"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "FindByOperator Refills Gateway",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://5.78.73.87:9001/api/v1/users/sales/list/operator?code=34EEMEJ875OO5NO85",
+									"protocol": "http",
+									"host": [
+										"5",
+										"78",
+										"73",
+										"87"
+									],
+									"port": "9001",
+									"path": [
+										"api",
+										"v1",
+										"users",
+										"sales",
+										"list",
+										"operator"
+									],
+									"query": [
+										{
+											"key": "code",
+											"value": "34EEMEJ875OO5NO85"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Created Refills Gateway",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"price\": \"30000\",\r\n    \"phoneNumber\": \"3175656438\",\r\n    \"description\": null,\r\n    \"userId\": 2,\r\n    \"operatorId\": 9\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://5.78.73.87:9001/api/v1/users/sales/created",
+									"protocol": "http",
+									"host": [
+										"5",
+										"78",
+										"73",
+										"87"
+									],
+									"port": "9001",
+									"path": [
+										"api",
+										"v1",
+										"users",
+										"sales",
+										"created"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Export Tod CSV Refills Gateway",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://5.78.73.87:9001/api/v1/users/sales/export",
+									"protocol": "http",
+									"host": [
+										"5",
+										"78",
+										"73",
+										"87"
+									],
+									"port": "9001",
+									"path": [
+										"api",
+										"v1",
+										"users",
+										"sales",
+										"export"
+									]
+								}
+							},
+							"response": []
+						}
+					],
+					"auth": {
+						"type": "bearer",
+						"bearer": [
+							{
+								"key": "token",
+								"value": "eyJhbGciOiJIUzUxMiJ9.eyJpbWFnZSI6Imh0dHA6Ly81Ljc4LjczLjg3L1JlZmlsbHMvVXNlcnMvYWRtaW4uanBnIiwic3ViIjoiYWRtaW4uMTIzQGhvdG1haWwuY29tIiwibmFtZXMiOiJMdWlzIiwiYWRkcmVzcyI6IkNyIDEyMyIsImRvY3VtZW50VHlwZSI6IkNDIiwicGhvbmUiOiIzMjQ1Njc4NzY1IiwiZG9jdW1lbnROdW1iZXIiOiI1NjQ1NjQ1NiIsImxhc3ROYW1lcyI6bnVsbCwiZXhwIjoxNzU4NTY2NDk5LCJ1c2VySWQiOjEsImlhdCI6MTc1ODU2Mjg5OSwiYXV0aG9yaXRpZXMiOlsiQURNSU4iXX0.jFryzPMIywFcBe-ppLQa6Vq4LopdRIobsJZ9bzHVAhtXtvXw4U-SIu0h3R1yFfooMrox0zz_mtnq1jJivt2zJQ",
+								"type": "string"
+							}
+						]
+					},
+					"event": [
+						{
+							"listen": "prerequest",
+							"script": {
+								"type": "text/javascript",
+								"exec": [
+									""
+								]
+							}
+						},
+						{
+							"listen": "test",
+							"script": {
+								"type": "text/javascript",
+								"exec": [
+									""
+								]
+							}
+						}
+					]
+				},
+				{
+					"name": "Operators",
+					"item": [
+						{
+							"name": "FindAll Operatos Gateway",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://5.78.73.87:9001/api/v1/users/operators/list",
+									"protocol": "http",
+									"host": [
+										"5",
+										"78",
+										"73",
+										"87"
+									],
+									"port": "9001",
+									"path": [
+										"api",
+										"v1",
+										"users",
+										"operators",
+										"list"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Search Operators Gateway",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://5.78.73.87:9001/api/v1/users/operators/search?name=o",
+									"protocol": "http",
+									"host": [
+										"5",
+										"78",
+										"73",
+										"87"
+									],
+									"port": "9001",
+									"path": [
+										"api",
+										"v1",
+										"users",
+										"operators",
+										"search"
+									],
+									"query": [
+										{
+											"key": "name",
+											"value": "o"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Find Operator By Name Gateway",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://5.78.73.87:9001/api/v1/users/operators?name=Movistar",
+									"protocol": "http",
+									"host": [
+										"5",
+										"78",
+										"73",
+										"87"
+									],
+									"port": "9001",
+									"path": [
+										"api",
+										"v1",
+										"users",
+										"operators"
+									],
+									"query": [
+										{
+											"key": "name",
+											"value": "Movistar"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Created Operator Gateway",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"code\": \"445534MICM54L\",\r\n    \"name\": \"Uff\",\r\n    \"description\": \"Empresa de comunicaciones Uff\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://5.78.73.87:9001/api/v1/users/operators/created",
+									"protocol": "http",
+									"host": [
+										"5",
+										"78",
+										"73",
+										"87"
+									],
+									"port": "9001",
+									"path": [
+										"api",
+										"v1",
+										"users",
+										"operators",
+										"created"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Edited Operator Gateway",
+							"request": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "access-validate",
+										"value": "true",
+										"type": "text",
+										"disabled": true
+									},
+									{
+										"key": "authorization",
+										"value": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJpbWFnZSI6bnVsbCwic3ViIjoicHJ1ZWJhLjEyM0Bob3RtYWlsLmNvbSIsIm5hbWVzIjoiUGVwaXRvIiwiYWRkcmVzcyI6IkNyIDEyMyIsImRvY3VtZW50VHlwZSI6IkNDIiwicGhvbmUiOiIzMjQ1Njc4NzY1IiwiZG9jdW1lbnROdW1iZXIiOiI1NjQ1NjQ1NiIsImxhc3ROYW1lcyI6bnVsbCwiZXhwIjoxNzU4MDgzMDczLCJ1c2VySWQiOjEsImlhdCI6MTc1ODA3OTQ3MywiYXV0aG9yaXRpZXMiOlsiQURNSU4iXX0.ShMWEpRlPcnaMH3_ejnUk91RF3WghF-1k6b78j-MJNlk16t0I9K11VJTvlUHUcLmvuTYqMIj40RCjIHrruqqnA",
+										"type": "text",
+										"disabled": true
+									},
+									{
+										"key": "gatewayOrigin",
+										"value": "http://5.78.73.87:8080/refills-app",
+										"type": "text",
+										"disabled": true
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"code\": \"FDYR9R4JFF4OFS\",\r\n    \"name\": \"Comunicaciones-Prueba\",\r\n    \"description\": \"Empresa de comunicaciones!\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://5.78.73.87:9001/api/v1/users/operators/modified",
+									"protocol": "http",
+									"host": [
+										"5",
+										"78",
+										"73",
+										"87"
+									],
+									"port": "9001",
+									"path": [
+										"api",
+										"v1",
+										"users",
+										"operators",
+										"modified"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Set Image Operator Gateway",
+							"request": {
+								"method": "PATCH",
+								"header": [],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "image",
+											"type": "file",
+											"src": "/C:/Users/user/Pictures/uff.png"
+										}
+									]
+								},
+								"url": {
+									"raw": "http://5.78.73.87:9001/api/v1/users/operators/set-image?code=FDW4IRER4NTTV54",
+									"protocol": "http",
+									"host": [
+										"5",
+										"78",
+										"73",
+										"87"
+									],
+									"port": "9001",
+									"path": [
+										"api",
+										"v1",
+										"users",
+										"operators",
+										"set-image"
+									],
+									"query": [
+										{
+											"key": "image",
+											"value": null,
+											"disabled": true
+										},
+										{
+											"key": "code",
+											"value": "FDW4IRER4NTTV54"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Export To CSV Operator Gateway",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://5.78.73.87:9001/api/v1/users/operators/export",
+									"protocol": "http",
+									"host": [
+										"5",
+										"78",
+										"73",
+										"87"
+									],
+									"port": "9001",
+									"path": [
+										"api",
+										"v1",
+										"users",
+										"operators",
+										"export"
+									]
+								}
+							},
+							"response": []
+						}
+					],
+					"auth": {
+						"type": "bearer",
+						"bearer": [
+							{
+								"key": "token",
+								"value": "eyJhbGciOiJIUzUxMiJ9.eyJpbWFnZSI6Imh0dHA6Ly81Ljc4LjczLjg3L1JlZmlsbHMvVXNlcnMvYWRtaW4uanBnIiwic3ViIjoiYWRtaW4uMTIzQGhvdG1haWwuY29tIiwibmFtZXMiOiJMdWlzIiwiYWRkcmVzcyI6IkNyIDEyMyIsImRvY3VtZW50VHlwZSI6IkNDIiwicGhvbmUiOiIzMjQ1Njc4NzY1IiwiZG9jdW1lbnROdW1iZXIiOiI1NjQ1NjQ1NiIsImxhc3ROYW1lcyI6bnVsbCwiZXhwIjoxNzU4NTcyMjc5LCJ1c2VySWQiOjEsImlhdCI6MTc1ODU2ODY3OSwiYXV0aG9yaXRpZXMiOlsiQURNSU4iXX0.uSkmJkUAtOdgT4yb5U-PgJ9CfwF5jxWpdwLvYUv-IN7aCgrchI3P9KyWxjOuLSIXNrPp6uMCCvXlAK_rK4rOxQ",
+								"type": "string"
+							}
+						]
+					},
+					"event": [
+						{
+							"listen": "prerequest",
+							"script": {
+								"type": "text/javascript",
+								"exec": [
+									""
+								]
+							}
+						},
+						{
+							"listen": "test",
+							"script": {
+								"type": "text/javascript",
+								"exec": [
+									""
+								]
+							}
+						}
+					]
+				},
+				{
+					"name": "Profiles",
+					"item": [
+						{
+							"name": "FindAll Profiles Gateway",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://5.78.73.87:9001/api/v1/users/profiles/list",
+									"protocol": "http",
+									"host": [
+										"5",
+										"78",
+										"73",
+										"87"
+									],
+									"port": "9001",
+									"path": [
+										"api",
+										"v1",
+										"users",
+										"profiles",
+										"list"
+									]
+								}
+							},
+							"response": []
+						}
+					],
+					"auth": {
+						"type": "bearer",
+						"bearer": [
+							{
+								"key": "token",
+								"value": "eyJhbGciOiJIUzUxMiJ9.eyJpbWFnZSI6Imh0dHA6Ly81Ljc4LjczLjg3L1JlZmlsbHMvVXNlcnMvYWRtaW4uanBnIiwic3ViIjoiYWRtaW4uMTIzQGhvdG1haWwuY29tIiwibmFtZXMiOiJMdWlzIiwiYWRkcmVzcyI6IkNyIDEyMyIsImRvY3VtZW50VHlwZSI6IkNDIiwicGhvbmUiOiIzMjQ1Njc4NzY1IiwiZG9jdW1lbnROdW1iZXIiOiI1NjQ1NjQ1NiIsImxhc3ROYW1lcyI6bnVsbCwiZXhwIjoxNzU4NTcyMjc5LCJ1c2VySWQiOjEsImlhdCI6MTc1ODU2ODY3OSwiYXV0aG9yaXRpZXMiOlsiQURNSU4iXX0.uSkmJkUAtOdgT4yb5U-PgJ9CfwF5jxWpdwLvYUv-IN7aCgrchI3P9KyWxjOuLSIXNrPp6uMCCvXlAK_rK4rOxQ",
+								"type": "string"
+							}
+						]
+					},
+					"event": [
+						{
+							"listen": "prerequest",
+							"script": {
+								"type": "text/javascript",
+								"exec": [
+									""
+								]
+							}
+						},
+						{
+							"listen": "test",
+							"script": {
+								"type": "text/javascript",
+								"exec": [
+									""
+								]
+							}
+						}
+					]
+				},
+				{
+					"name": "Login",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"dmFsZW50aW5hMTIzQGdtYWlsLmNvbQ==\",\r\n    \"password\": \"VmFsZW50aW5hLjEyMy4=\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:9001/api/v1/users/login",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9001",
+							"path": [
+								"api",
+								"v1",
+								"users",
+								"login"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Refills",
+			"item": [
+				{
+					"name": "FindAll Refills",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "access-validate",
+								"value": "true",
+								"type": "text"
+							},
+							{
+								"key": "authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJpbWFnZSI6bnVsbCwic3ViIjoicHJ1ZWJhLjEyM0Bob3RtYWlsLmNvbSIsIm5hbWVzIjoiUGVwaXRvIiwiYWRkcmVzcyI6IkNyIDEyMyIsImRvY3VtZW50VHlwZSI6IkNDIiwicGhvbmUiOiIzMjQ1Njc4NzY1IiwiZG9jdW1lbnROdW1iZXIiOiI1NjQ1NjQ1NiIsImxhc3ROYW1lcyI6bnVsbCwiZXhwIjoxNzU4MDgzMDczLCJ1c2VySWQiOjEsImlhdCI6MTc1ODA3OTQ3MywiYXV0aG9yaXRpZXMiOlsiQURNSU4iXX0.ShMWEpRlPcnaMH3_ejnUk91RF3WghF-1k6b78j-MJNlk16t0I9K11VJTvlUHUcLmvuTYqMIj40RCjIHrruqqnA",
+								"type": "text"
+							},
+							{
+								"key": "gatewayOrigin",
+								"value": "http://5.78.73.87:9001",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:9003/api/v1/refills/sales/list",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9003",
+							"path": [
+								"api",
+								"v1",
+								"refills",
+								"sales",
+								"list"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "FindByUser Refills",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "access-validate",
+								"value": "true",
+								"type": "text"
+							},
+							{
+								"key": "authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJpbWFnZSI6bnVsbCwic3ViIjoicHJ1ZWJhLjEyM0Bob3RtYWlsLmNvbSIsIm5hbWVzIjoiUGVwaXRvIiwiYWRkcmVzcyI6IkNyIDEyMyIsImRvY3VtZW50VHlwZSI6IkNDIiwicGhvbmUiOiIzMjQ1Njc4NzY1IiwiZG9jdW1lbnROdW1iZXIiOiI1NjQ1NjQ1NiIsImxhc3ROYW1lcyI6bnVsbCwiZXhwIjoxNzU4MDgzMDczLCJ1c2VySWQiOjEsImlhdCI6MTc1ODA3OTQ3MywiYXV0aG9yaXRpZXMiOlsiQURNSU4iXX0.ShMWEpRlPcnaMH3_ejnUk91RF3WghF-1k6b78j-MJNlk16t0I9K11VJTvlUHUcLmvuTYqMIj40RCjIHrruqqnA",
+								"type": "text"
+							},
+							{
+								"key": "gatewayOrigin",
+								"value": "http://5.78.73.87:9001",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:9003/api/v1/refills/sales/list/user?email=pruebas@gmail.com",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9003",
+							"path": [
+								"api",
+								"v1",
+								"refills",
+								"sales",
+								"list",
+								"user"
+							],
+							"query": [
+								{
+									"key": "email",
+									"value": "pruebas@gmail.com"
+								},
+								{
+									"key": "access-validate",
+									"value": null,
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "FindByOperators Refills",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "access-validate",
+								"value": "true",
+								"type": "text"
+							},
+							{
+								"key": "authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJpbWFnZSI6bnVsbCwic3ViIjoicHJ1ZWJhLjEyM0Bob3RtYWlsLmNvbSIsIm5hbWVzIjoiUGVwaXRvIiwiYWRkcmVzcyI6IkNyIDEyMyIsImRvY3VtZW50VHlwZSI6IkNDIiwicGhvbmUiOiIzMjQ1Njc4NzY1IiwiZG9jdW1lbnROdW1iZXIiOiI1NjQ1NjQ1NiIsImxhc3ROYW1lcyI6bnVsbCwiZXhwIjoxNzU4MDgzMDczLCJ1c2VySWQiOjEsImlhdCI6MTc1ODA3OTQ3MywiYXV0aG9yaXRpZXMiOlsiQURNSU4iXX0.ShMWEpRlPcnaMH3_ejnUk91RF3WghF-1k6b78j-MJNlk16t0I9K11VJTvlUHUcLmvuTYqMIj40RCjIHrruqqnA",
+								"type": "text"
+							},
+							{
+								"key": "gatewayOrigin",
+								"value": "http://5.78.73.87:9001",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:9003/api/v1/refills/sales/list/operator?code=55RRFFT55TGGÑK5P5O",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9003",
+							"path": [
+								"api",
+								"v1",
+								"refills",
+								"sales",
+								"list",
+								"operator"
+							],
+							"query": [
+								{
+									"key": "code",
+									"value": "55RRFFT55TGGÑK5P5O"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Created Refill",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "access-validate",
+								"value": "true",
+								"type": "text"
+							},
+							{
+								"key": "authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJpbWFnZSI6bnVsbCwic3ViIjoicHJ1ZWJhLjEyM0Bob3RtYWlsLmNvbSIsIm5hbWVzIjoiUGVwaXRvIiwiYWRkcmVzcyI6IkNyIDEyMyIsImRvY3VtZW50VHlwZSI6IkNDIiwicGhvbmUiOiIzMjQ1Njc4NzY1IiwiZG9jdW1lbnROdW1iZXIiOiI1NjQ1NjQ1NiIsImxhc3ROYW1lcyI6bnVsbCwiZXhwIjoxNzU4MDgzMDczLCJ1c2VySWQiOjEsImlhdCI6MTc1ODA3OTQ3MywiYXV0aG9yaXRpZXMiOlsiQURNSU4iXX0.ShMWEpRlPcnaMH3_ejnUk91RF3WghF-1k6b78j-MJNlk16t0I9K11VJTvlUHUcLmvuTYqMIj40RCjIHrruqqnA",
+								"type": "text"
+							},
+							{
+								"key": "gatewayOrigin",
+								"value": "http://5.78.73.87:9001",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"price\": \"30000\",\r\n    \"phoneNumber\": \"3175656438\",\r\n    \"description\": null,\r\n    \"userId\": 2,\r\n    \"operatorId\": 9\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:9003/api/v1/refills/sales/created",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9003",
+							"path": [
+								"api",
+								"v1",
+								"refills",
+								"sales",
+								"created"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Export To CSV Refills",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "access-validate",
+								"value": "true",
+								"type": "text"
+							},
+							{
+								"key": "authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJpbWFnZSI6bnVsbCwic3ViIjoicHJ1ZWJhLjEyM0Bob3RtYWlsLmNvbSIsIm5hbWVzIjoiUGVwaXRvIiwiYWRkcmVzcyI6IkNyIDEyMyIsImRvY3VtZW50VHlwZSI6IkNDIiwicGhvbmUiOiIzMjQ1Njc4NzY1IiwiZG9jdW1lbnROdW1iZXIiOiI1NjQ1NjQ1NiIsImxhc3ROYW1lcyI6bnVsbCwiZXhwIjoxNzU4MDgzMDczLCJ1c2VySWQiOjEsImlhdCI6MTc1ODA3OTQ3MywiYXV0aG9yaXRpZXMiOlsiQURNSU4iXX0.ShMWEpRlPcnaMH3_ejnUk91RF3WghF-1k6b78j-MJNlk16t0I9K11VJTvlUHUcLmvuTYqMIj40RCjIHrruqqnA",
+								"type": "text"
+							},
+							{
+								"key": "gatewayOrigin",
+								"value": "http://5.78.73.87:9001",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:9003/api/v1/refills/sales/export",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9003",
+							"path": [
+								"api",
+								"v1",
+								"refills",
+								"sales",
+								"export"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Operators",
+			"item": [
+				{
+					"name": "FindAll Operators",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "access-validate",
+								"value": "true",
+								"type": "text"
+							},
+							{
+								"key": "authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJpbWFnZSI6bnVsbCwic3ViIjoicHJ1ZWJhLjEyM0Bob3RtYWlsLmNvbSIsIm5hbWVzIjoiUGVwaXRvIiwiYWRkcmVzcyI6IkNyIDEyMyIsImRvY3VtZW50VHlwZSI6IkNDIiwicGhvbmUiOiIzMjQ1Njc4NzY1IiwiZG9jdW1lbnROdW1iZXIiOiI1NjQ1NjQ1NiIsImxhc3ROYW1lcyI6bnVsbCwiZXhwIjoxNzU4MDgzMDczLCJ1c2VySWQiOjEsImlhdCI6MTc1ODA3OTQ3MywiYXV0aG9yaXRpZXMiOlsiQURNSU4iXX0.ShMWEpRlPcnaMH3_ejnUk91RF3WghF-1k6b78j-MJNlk16t0I9K11VJTvlUHUcLmvuTYqMIj40RCjIHrruqqnA",
+								"type": "text"
+							},
+							{
+								"key": "gatewayOrigin",
+								"value": "http://5.78.73.87:9001",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:9002/api/v1/refills/operators/list",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9002",
+							"path": [
+								"api",
+								"v1",
+								"refills",
+								"operators",
+								"list"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Search Operator",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "access-validate",
+								"value": "true",
+								"type": "text"
+							},
+							{
+								"key": "authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJpbWFnZSI6bnVsbCwic3ViIjoicHJ1ZWJhLjEyM0Bob3RtYWlsLmNvbSIsIm5hbWVzIjoiUGVwaXRvIiwiYWRkcmVzcyI6IkNyIDEyMyIsImRvY3VtZW50VHlwZSI6IkNDIiwicGhvbmUiOiIzMjQ1Njc4NzY1IiwiZG9jdW1lbnROdW1iZXIiOiI1NjQ1NjQ1NiIsImxhc3ROYW1lcyI6bnVsbCwiZXhwIjoxNzU4MDgzMDczLCJ1c2VySWQiOjEsImlhdCI6MTc1ODA3OTQ3MywiYXV0aG9yaXRpZXMiOlsiQURNSU4iXX0.ShMWEpRlPcnaMH3_ejnUk91RF3WghF-1k6b78j-MJNlk16t0I9K11VJTvlUHUcLmvuTYqMIj40RCjIHrruqqnA",
+								"type": "text"
+							},
+							{
+								"key": "gatewayOrigin",
+								"value": "http://5.78.73.87:8080/refills-app",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:9091/api/v1/refills/operators/search?name=o",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9091",
+							"path": [
+								"api",
+								"v1",
+								"refills",
+								"operators",
+								"search"
+							],
+							"query": [
+								{
+									"key": "name",
+									"value": "o"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Find Operator By Name",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "access-validate",
+								"value": "true",
+								"type": "text"
+							},
+							{
+								"key": "authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJpbWFnZSI6bnVsbCwic3ViIjoicHJ1ZWJhLjEyM0Bob3RtYWlsLmNvbSIsIm5hbWVzIjoiUGVwaXRvIiwiYWRkcmVzcyI6IkNyIDEyMyIsImRvY3VtZW50VHlwZSI6IkNDIiwicGhvbmUiOiIzMjQ1Njc4NzY1IiwiZG9jdW1lbnROdW1iZXIiOiI1NjQ1NjQ1NiIsImxhc3ROYW1lcyI6bnVsbCwiZXhwIjoxNzU4MDgzMDczLCJ1c2VySWQiOjEsImlhdCI6MTc1ODA3OTQ3MywiYXV0aG9yaXRpZXMiOlsiQURNSU4iXX0.ShMWEpRlPcnaMH3_ejnUk91RF3WghF-1k6b78j-MJNlk16t0I9K11VJTvlUHUcLmvuTYqMIj40RCjIHrruqqnA",
+								"type": "text"
+							},
+							{
+								"key": "gatewayOrigin",
+								"value": "http://5.78.73.87:8080/refills-app",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:9091/api/v1/refills/operators?name=Claro",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9091",
+							"path": [
+								"api",
+								"v1",
+								"refills",
+								"operators"
+							],
+							"query": [
+								{
+									"key": "name",
+									"value": "Claro"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Created Operator",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "access-validate",
+								"value": "true",
+								"type": "text"
+							},
+							{
+								"key": "authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJpbWFnZSI6bnVsbCwic3ViIjoicHJ1ZWJhLjEyM0Bob3RtYWlsLmNvbSIsIm5hbWVzIjoiUGVwaXRvIiwiYWRkcmVzcyI6IkNyIDEyMyIsImRvY3VtZW50VHlwZSI6IkNDIiwicGhvbmUiOiIzMjQ1Njc4NzY1IiwiZG9jdW1lbnROdW1iZXIiOiI1NjQ1NjQ1NiIsImxhc3ROYW1lcyI6bnVsbCwiZXhwIjoxNzU4MDgzMDczLCJ1c2VySWQiOjEsImlhdCI6MTc1ODA3OTQ3MywiYXV0aG9yaXRpZXMiOlsiQURNSU4iXX0.ShMWEpRlPcnaMH3_ejnUk91RF3WghF-1k6b78j-MJNlk16t0I9K11VJTvlUHUcLmvuTYqMIj40RCjIHrruqqnA",
+								"type": "text"
+							},
+							{
+								"key": "gatewayOrigin",
+								"value": "http://5.78.73.87:9001",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"code\": \"2112J3HYY4I7I\",\r\n    \"name\": \"Etb\",\r\n    \"description\": \"Lo mejor de lo mejor!\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://5.78.73.87:9002/api/v1/refills/operators/created",
+							"protocol": "http",
+							"host": [
+								"5",
+								"78",
+								"73",
+								"87"
+							],
+							"port": "9002",
+							"path": [
+								"api",
+								"v1",
+								"refills",
+								"operators",
+								"created"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Edited Operator",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "access-validate",
+								"value": "true",
+								"type": "text"
+							},
+							{
+								"key": "authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJpbWFnZSI6bnVsbCwic3ViIjoicHJ1ZWJhLjEyM0Bob3RtYWlsLmNvbSIsIm5hbWVzIjoiUGVwaXRvIiwiYWRkcmVzcyI6IkNyIDEyMyIsImRvY3VtZW50VHlwZSI6IkNDIiwicGhvbmUiOiIzMjQ1Njc4NzY1IiwiZG9jdW1lbnROdW1iZXIiOiI1NjQ1NjQ1NiIsImxhc3ROYW1lcyI6bnVsbCwiZXhwIjoxNzU4MDgzMDczLCJ1c2VySWQiOjEsImlhdCI6MTc1ODA3OTQ3MywiYXV0aG9yaXRpZXMiOlsiQURNSU4iXX0.ShMWEpRlPcnaMH3_ejnUk91RF3WghF-1k6b78j-MJNlk16t0I9K11VJTvlUHUcLmvuTYqMIj40RCjIHrruqqnA",
+								"type": "text"
+							},
+							{
+								"key": "gatewayOrigin",
+								"value": "http://5.78.73.87:9001",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"code\": \"FDYR9R4JFF4OFS\",\r\n    \"name\": \"Comunicaciones-Prueba\",\r\n    \"description\": \"Empresa de comunicaciones de la región!\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://5.78.73.87:9002/api/v1/refills/operators/modified",
+							"protocol": "http",
+							"host": [
+								"5",
+								"78",
+								"73",
+								"87"
+							],
+							"port": "9002",
+							"path": [
+								"api",
+								"v1",
+								"refills",
+								"operators",
+								"modified"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Set Image Operator",
+					"request": {
+						"method": "PATCH",
+						"header": [
+							{
+								"key": "access-validate",
+								"value": "true",
+								"type": "text"
+							},
+							{
+								"key": "authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJpbWFnZSI6bnVsbCwic3ViIjoicHJ1ZWJhLjEyM0Bob3RtYWlsLmNvbSIsIm5hbWVzIjoiUGVwaXRvIiwiYWRkcmVzcyI6IkNyIDEyMyIsImRvY3VtZW50VHlwZSI6IkNDIiwicGhvbmUiOiIzMjQ1Njc4NzY1IiwiZG9jdW1lbnROdW1iZXIiOiI1NjQ1NjQ1NiIsImxhc3ROYW1lcyI6bnVsbCwiZXhwIjoxNzU4MDgzMDczLCJ1c2VySWQiOjEsImlhdCI6MTc1ODA3OTQ3MywiYXV0aG9yaXRpZXMiOlsiQURNSU4iXX0.ShMWEpRlPcnaMH3_ejnUk91RF3WghF-1k6b78j-MJNlk16t0I9K11VJTvlUHUcLmvuTYqMIj40RCjIHrruqqnA",
+								"type": "text"
+							},
+							{
+								"key": "gatewayOrigin",
+								"value": "http://5.78.73.87:8080/refills-app",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/user/Pictures/wom.png"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://5.78.73.87:9002/api/v1/refills/operators/set-image?name=Wom",
+							"protocol": "http",
+							"host": [
+								"5",
+								"78",
+								"73",
+								"87"
+							],
+							"port": "9002",
+							"path": [
+								"api",
+								"v1",
+								"refills",
+								"operators",
+								"set-image"
+							],
+							"query": [
+								{
+									"key": "name",
+									"value": "Wom"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
